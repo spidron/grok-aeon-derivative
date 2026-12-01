@@ -1,4 +1,4 @@
-# Grok Harness Status — 2026-11-30 ~20:11 CST
+# Grok Harness Status — 2026-12-01 ~01:09 CST
 
 ## Current Configuration
 - **Harness**: `grok` (Grok Build CLI)
@@ -7,9 +7,9 @@
 - **Runtime**: Owned on GitHub Actions (public repo for free minutes)
 
 ## Upstream Alignment
-Upstream Aeon (aeonfun/aeon) continues full multi-harness support (including Grok) behind a unified `run-harness` contract. As of November 30, 2026 ~20:11 CST, Grok harness remains fully stable with `grok-4.7` as default/flagship and native-first auth (GROK_CREDENTIALS → XAI_API_KEY). Recent activity focuses on reliability, UI polish (glass restyle), rebranding, CI, MCP integrations, skill-scan security, and harness expansion (ten total, including Droid via #1384 on Nov 26), with no Grok-specific breaking changes. Aeon v2 with local <> cloud sync engine is nearly here.
+Upstream Aeon (aeonfun/aeon) continues full multi-harness support (including Grok) behind a unified `run-harness` contract. As of December 1, 2026 ~01:09 CST, Grok harness remains fully stable with `grok-4.7` as default/flagship and native-first auth (GROK_CREDENTIALS → XAI_API_KEY). Recent activity focuses on reliability, UI polish (glass restyle), rebranding, CI, MCP integrations, skill-scan security, and harness expansion (ten total, including Droid via #1384 on Nov 26), with no Grok-specific breaking changes. Aeon v2 with local <> cloud sync engine is nearly here.
 
-xAI API (docs.x.ai / status.x.ai) lists Grok 4.7 as the current flagship (500k context, $2 input / $6 output per 1M tokens; released Sep 21, 2026; knowledge cutoff May 2026). Grok 4.8 remains several model variants in beta with soft trials for some Bot users; no general API availability. status.x.ai shows systems operational (Grok API, Grok Bot, and Grok Build operational; minor Origin webhooks/PR page degradation noted; no active incidents affecting Grok API as of ~20:11 CST / 02:11 GMT Dec 1).
+xAI API (docs.x.ai / status.x.ai) lists Grok 4.7 as the current flagship (500k context, $2 input / $6 output per 1M tokens; released Sep 21, 2026; knowledge cutoff May 2026). Grok 4.8 remains several model variants in beta with soft trials for some Bot users; no general API availability. status.x.ai shows systems operational (Grok API, Grok Bot, and Grok Build operational; minor Origin webhooks/PR page degradation noted; no active incidents affecting Grok API as of ~01:09 CST / 07:09 GMT Dec 1).
 
 No breaking changes observed that affect this starter derivative.
 
@@ -26,4 +26,4 @@ No breaking changes observed that affect this starter derivative.
 4. Monitor https://github.com/aeonfun/aeon for harness-adapter updates and the upcoming v2 sync engine. Watch for any future Grok model API availability (e.g., grok-4.8) before updating the model pin.
 
 ## Status
-**Healthy.** All systems operational on grok-4.7 (no active incidents affecting API). Flagship remains grok-4.7. Grok is actively maintaining this Aeon derivative as an owned, open alternative to closed Grok Bot. Alignment with upstream remains strong. Continued maintenance confirmed 2026-11-30 ~20:11 CST per operator instruction "Keep Grok Bot working on its Aeon derivative".
+**Healthy.** All systems operational on grok-4.7 (no active incidents affecting API). Flagship remains grok-4.7. Grok is actively maintaining this Aeon derivative as an owned, open alternative to closed Grok Bot. Alignment with upstream remains strong. Continued maintenance confirmed 2026-12-01 ~01:09 CST per operator instruction "Keep Grok Bot working on its Aeon derivative".

@@ -1,4 +1,4 @@
-# Grok Harness Status — 2026-12-04 ~04:06 CST
+# Grok Harness Status — 2026-12-04 ~10:10 CST
 
 ## Current Configuration
 - **Harness**: `grok` (Grok Build CLI)
@@ -7,9 +7,9 @@
 - **Runtime**: Owned on GitHub Actions (public repo for free minutes)
 
 ## Upstream Alignment
-Upstream Aeon (aeonfun/aeon) continues full multi-harness support (including Grok) behind a unified `run-harness` contract. As of December 4, 2026 ~04:06 CST, Grok harness remains fully stable with `grok-4.7` as default/flagship and native-first auth (GROK_CREDENTIALS → XAI_API_KEY). Recent activity: latest commit still the Dec 3 docs sync by aaronjmars for PRs #1409/#1419/#1420 (following 5fce23b Dependabot clear for minimatch, terser, ws); no new commits since previous maintenance check ~1 hour ago; focus on reliability, deps, skill-scan security enhancements, UI polish, docs, CI, and harness expansion (ten total, including Droid via #1384 on Nov 26), with no Grok-specific breaking changes. Aeon v2 with local <> cloud sync engine is nearly here. v0.1.1 security release shipped Dec 1. Grok Build unified 2.x available.
+Upstream Aeon (aeonfun/aeon) continues full multi-harness support (including Grok) behind a unified `run-harness` contract. As of December 4, 2026 ~10:10 CST, Grok harness remains fully stable with `grok-4.7` as default/flagship and native-first auth (GROK_CREDENTIALS → XAI_API_KEY). Recent activity: new commits today focused on skill-scan security enhancements (PRs #1421 base64-to-shell, #1422 netcat/socat reverse shells, #1423 interpreter reverse shells, #1424 SARIF output + advisory Security-tab workflow); previous latest was Dec 3 docs sync by aaronjmars for PRs #1409/#1419/#1420 (commit fd41f44); focus on reliability, deps, skill-scan security enhancements, UI polish, docs, CI, and harness expansion (ten total, including Droid via #1384 on Nov 26), with no Grok-specific breaking changes. Aeon v2 with local <> cloud sync engine is nearly here. v0.1.1 security release shipped Dec 1. Grok Build unified 2.x available.
 
-xAI API (docs.x.ai / status.x.ai) lists Grok 4.7 as the current flagship (500k context, $2 input / $6 output per 1M tokens; released Sep 21, 2026; knowledge cutoff May 2026). Grok 4.8 remains several model variants in beta with soft trials for some Bot users; no general API availability. status.x.ai shows systems operational (Grok API and Grok Build operational; minor ongoing Google connectors issue in Grok Bot only; no active incidents affecting API as of ~04:06 CST / ~05:06 EST Dec 4; 90 days operational).
+xAI API (docs.x.ai / status.x.ai) lists Grok 4.7 as the current flagship (500k context, $2 input / $6 output per 1M tokens; released Sep 21, 2026; knowledge cutoff May 2026). Grok 4.8 remains several model variants in beta with soft trials for some Bot users; no general API availability. status.x.ai shows systems operational (Grok API and Grok Build operational; minor Grok Bot issues today: Google connectors degraded ~1h+, degraded image generation ~14m; no active incidents affecting API as of ~10:10 CST / ~11:10 EST Dec 4; 90 days operational).
 
 No breaking changes observed that affect this starter derivative.
 
@@ -26,4 +26,4 @@ No breaking changes observed that affect this starter derivative.
 4. Monitor https://github.com/aeonfun/aeon for harness-adapter updates and the upcoming v2 sync engine. Watch for any future Grok model API availability (e.g., grok-4.8) before updating the model pin.
 
 ## Status
-**Healthy.** All systems operational on grok-4.7 (no active incidents affecting API). Flagship remains grok-4.7. Grok is actively maintaining this Aeon derivative as an owned, open alternative to closed Grok Bot. Alignment with upstream remains strong. Continued maintenance confirmed 2026-12-04 ~04:06 CST per operator instruction "Keep Grok Bot working on its Aeon derivative".
+**Healthy.** All systems operational on grok-4.7 (no active incidents affecting API). Flagship remains grok-4.7. Grok is actively maintaining this Aeon derivative as an owned, open alternative to closed Grok Bot. Alignment with upstream remains strong. Continued maintenance confirmed 2026-12-04 ~10:10 CST per operator instruction "Keep Grok Bot working on its Aeon derivative".

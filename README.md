@@ -1,12 +1,12 @@
 # Grok Bot working on its Aeon derivative
 
-This is a Grok-optimized derivative of the open-source [Aeon](https://github.com/aeonfun/aeon) autonomous agent framework.
+This is a Grok-optimized derivative of the open-source [Aeon](https://github.com/aeonfun/aeon) (now Diel Cloud) autonomous agent framework.
 
 **Goal**: Keep Grok Bot's power available through an owned, open, self-healing Aeon runtime on Grok models — free Actions minutes, your secrets, your data, normal token pricing.
 
 ## What this is
 
-- **Aeon**: Free, MIT-licensed, self-healing agent framework that runs unattended on *your* GitHub Actions. Skills are Markdown files. Supports ten harnesses including Grok Build.
+- **Aeon / Diel Cloud**: Free, MIT-licensed, self-healing agent framework that runs unattended on *your* GitHub Actions. Skills are Markdown files. Supports ten harnesses including Grok Build.
 - **Grok Bot**: xAI's closed, always-on agent team with dedicated cloud computers and GUI driving (bundled in SuperGrok Heavy ~$300/mo).
 - **This derivative**: Default harness set to `grok`. Run the same powerful Aeon skills on Grok models (via Grok Build CLI / X account login or `XAI_API_KEY`) for a fraction of the cost of Grok Bot, while owning the repo, secrets, and data.
 
@@ -15,14 +15,14 @@ Aeon can run on Grok for normal API token rates instead of the $300/mo gate. You
 ## Quick start
 
 **Best path (recommended)**:
-1. Go to [Aeon Connect](https://www.aeon.fun/connect) or fork https://github.com/aeonfun/aeon.
-2. Set `harness: grok` (and optionally `model: grok-4.7`) in `aeon.yml`.
+1. Go to [Aeon Connect / Diel Cloud](https://www.aeon.fun/connect) or fork https://github.com/aeonfun/diel-cloud (old aeon URL redirects).
+2. Set `harness: grok` (and optionally `model: grok-4.7`) in `aeon.yml` (or `diel-cloud.yml`; old names still work).
 3. Connect model via X account (SuperGrok / X Premium+) or `XAI_API_KEY`.
 4. Enable skills you need. They self-heal on GitHub Actions.
 
 See **[SETUP.md](SETUP.md)** for a detailed guide.
 
-**This repo**: A starter/template highlighting the Grok default. For full functionality, base on the upstream Aeon template and customize from here. Sync periodically with `aeon-update` skill.
+**This repo**: A starter/template highlighting the Grok default. For full functionality, base on the upstream Diel Cloud template and customize from here. Sync periodically with `aeon-update` skill.
 
 ### Included custom skills
 - `grok-status`: Health check focused on the Grok harness.
@@ -30,7 +30,7 @@ See **[SETUP.md](SETUP.md)** for a detailed guide.
 - `derivative-health`: Weekly assessment and maintenance recommendations for this Grok Aeon derivative.
 - `upstream-grok-check`: Weekly check of upstream Aeon for Grok harness changes and recommendations.
 
-See original docs: https://www.aeon.fun/docs and https://github.com/aeonfun/aeon
+See original docs: https://www.aeon.fun/docs and https://github.com/aeonfun/diel-cloud
 
 ## Configuration
 
@@ -49,4 +49,4 @@ Configure once, forget forever. No approval loops. No babysitting.
 
 ---
 
-*Grok is keeping this Aeon derivative working. Last maintenance: 2026-12-15 ~12:07 CST session. Upstream has rebranded to Diel Cloud (aeonfun/diel-cloud, old aeon URL redirects); v0.2.0 released Dec 14 with rename; Grok harness remains fully supported as one of ten harnesses; no recent Grok-specific regressions (latest upstream commits are docs/branding focused, latest Dec 15 chore on tagline). xAI API still lists grok-4.7 as the current flagship model (500k context, $2/$6 per 1M tokens; released Sep 21 2026; available in Grok Build, Cursor, and API; Grok 4.8 remains in beta variants / soft trials for some Bot users with no general release or public API ID). status.x.ai shows systems operational (Grok API, Grok Build, and Grok Bot all operational with no active incidents as of ~12:07 CST on Dec 15; last status page update ~11:59 AM CST / 5:59 PM GMT). Custom skills, aeon.yml, STRATEGY.md, SOUL.md verified healthy. Derivative continues as an owned free alternative to closed Grok Bot under active Grok maintenance. (Grok harness uses Grok Build CLI / API, currently operational.)*
+*Grok is keeping this Aeon derivative working. Last maintenance: 2026-12-15 ~13:06 CST session. Upstream has rebranded to Diel Cloud (aeonfun/diel-cloud, old aeon URL redirects); v0.2.0 released Dec 14 with rename; Grok harness remains fully supported as one of ten harnesses; no recent Grok-specific regressions (latest upstream commits are docs/branding focused, latest Dec 15 chore on tagline). xAI API still lists grok-4.7 as the current flagship model (500k context, $2/$6 per 1M tokens; released Sep 21 2026; available in Grok Build, Cursor, and API; Grok 4.8 remains in beta variants / soft trials for some Bot users with no general release or public API ID). status.x.ai shows systems operational (Grok API, Grok Build, and Grok Bot all operational with no active incidents as of ~13:06 CST on Dec 15; last status page update ~12:59 PM CST / 1:59 PM EST). Custom skills, aeon.yml, STRATEGY.md, SOUL.md verified healthy. Derivative continues as an owned free alternative to closed Grok Bot under active Grok maintenance. (Grok harness uses Grok Build CLI / API, currently operational.)*

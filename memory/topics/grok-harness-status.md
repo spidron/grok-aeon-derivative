@@ -1,4 +1,4 @@
-# Grok Harness Status — 2026-12-20 ~01:10 CST
+# Grok Harness Status — 2026-12-20 ~03:08 CST
 
 ## Current Configuration
 - **Harness**: `grok` (Grok Build CLI)
@@ -8,9 +8,9 @@
 - **API Endpoint**: Global now https://api.grok.com (api.x.ai continues to be supported; existing keys work)
 
 ## Upstream Alignment
-Upstream Aeon (now Diel Cloud at aeonfun/diel-cloud) continues full multi-harness support (including Grok) behind a unified `run-harness` contract. As of December 20, 2026 ~01:10 CST, Grok harness remains fully stable with `grok-4.7` as default/flagship and native-first auth (GROK_CREDENTIALS → XAI_API_KEY). Recent activity: Dec 19 commits migrated all X-reading skills to exclusively use Grok x_search (twitterapi.io permanently discontinued with HTTP 410 service_discontinued); these now require XAI_API_KEY. No Grok-specific regressions. Continues on non-harness work (v0.2.0 rebrand to Diel Cloud on Dec 14, docs refresh, tagline updates, security enhancements, Qwen harness added Dec 15 as the eleventh, minor runner fixes). Aeon v2 with local <> cloud sync engine is nearly here. Confirmed in upstream docs/harnesses.md: default model for grok is grok-4.7; eleven harnesses total.
+Upstream Aeon (now Diel Cloud at aeonfun/diel-cloud) continues full multi-harness support (including Grok) behind a unified `run-harness` contract. As of December 20, 2026 ~03:08 CST, Grok harness remains fully stable with `grok-4.7` as default/flagship and native-first auth (GROK_CREDENTIALS → XAI_API_KEY). Recent activity: Dec 19 commits migrated all X-reading skills to exclusively use Grok x_search (twitterapi.io permanently discontinued with HTTP 410 service_discontinued); these now require XAI_API_KEY. No Grok-specific regressions. Continues on non-harness work (v0.2.0 rebrand to Diel Cloud on Dec 14, docs refresh, tagline updates, security enhancements, Qwen harness added Dec 15 as the eleventh, minor runner fixes). Aeon v2 with local <> cloud sync engine is nearly here. Confirmed in upstream docs/harnesses.md: default model for grok is grok-4.7; eleven harnesses total.
 
-xAI / Grok API (docs.grok.com / docs.x.ai / status.x.ai / grok.com) lists Grok 4.7 as the current flagship (500k context, $2 input / $6 output per 1M tokens; released Sep 21, 2026). Grok 4.8 announced to ship next week (week of Dec 21, 1.7T, major improvement over 4.7, not yet leading); no general API availability as of Dec 20. Global endpoint is now https://api.grok.com (api.x.ai still supported). status.x.ai (as of ~01:10 CST on Dec 20): all systems operational (Grok API, Grok Build, and Grok Bot) with no active incidents; 90 Days Operational confirmed.
+xAI / Grok API (docs.grok.com / docs.x.ai / status.x.ai / grok.com) lists Grok 4.7 as the current flagship (500k context, $2 input / $6 output per 1M tokens; released Sep 21, 2026). Grok 4.8 announced to ship next week (week of Dec 21, 1.7T, major improvement over 4.7, not yet leading); no general API availability as of Dec 20. Global endpoint is now https://api.grok.com (api.x.ai still supported). status.x.ai (as of ~03:08 CST on Dec 20): all systems operational (Grok API, Grok Build, and Grok Bot) with no active incidents; 90 Days Operational confirmed.
 
 No breaking changes observed that affect this starter derivative. **Note**: Grok harness uses Grok Build CLI (`grok -p`) or API, which is currently operational. The upstream X-skill migration further advantages the Grok harness.
 
@@ -28,4 +28,4 @@ No breaking changes observed that affect this starter derivative. **Note**: Grok
 5. Monitor status.x.ai for any future incidents. Consider migrating clients to api.grok.com if preferred (keys remain compatible).
 
 ## Status
-**Healthy.** All systems operational. Flagship remains grok-4.7. Grok is actively maintaining this Aeon derivative as an owned, open alternative to closed Grok Bot. Alignment with upstream remains strong. Continued maintenance confirmed 2026-12-20 ~01:10 CST per operator instruction "Keep Grok Bot working on its Aeon derivative". Upstream X skills now Grok-native.
+**Healthy.** All systems operational. Flagship remains grok-4.7. Grok is actively maintaining this Aeon derivative as an owned, open alternative to closed Grok Bot. Alignment with upstream remains strong. Continued maintenance confirmed 2026-12-20 ~03:08 CST per operator instruction "Keep Grok Bot working on its Aeon derivative". Upstream X skills now Grok-native.
